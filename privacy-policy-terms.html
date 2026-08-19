@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy &amp; Terms and Conditions | Scavuzzo's Inc.</title>
+<style>
+  :root {
+    --ink: #1f2a2e;
+    --ink-soft: #4b5a5f;
+    --paper: #ffffff;
+    --panel: #f1efe8;
+    --line: #dcd7ca;
+    --accent: rgb(166, 8, 8);
+    --accent-soft: #dce8e2;
+    --rule-width: 3px;
+    --max-w: 780px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .masthead {
+    background: var(--paper);
+    color: var(--ink);
+    padding: 2.75rem 1.5rem 2rem;
+    text-align: center;
+    border-bottom: var(--rule-width) solid var(--paper);
+  }
+
+  .masthead .crate-label {
+    font-family: "Courier New", monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    opacity: 0.75;
+    margin: 0 0 0.9rem;
+  }
+
+  .masthead h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700;
+    font-size: clamp(1.7rem, 4vw, 2.5rem);
+    margin: 0 0 0.5rem;
+    letter-spacing: -0.01em;
+  }
+
+  .masthead p {
+    margin: 0;
+    font-size: 0.95rem;
+    opacity: 0.85;
+    font-style: italic;
+  }
+
+  .wrap {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  .notice {
+    max-width: var(--max-w);
+    margin: 2rem auto 0;
+    padding: 0 1.5rem;
+  }
+
+  .notice-box {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+    background: var(--panel);
+    border-left: var(--rule-width) solid var(--accent);
+    padding: 0.9rem 1.1rem;
+    border-radius: 2px;
+  }
+
+  nav.toc {
+    max-width: var(--max-w);
+    margin: 2.25rem auto 0;
+    padding: 0 1.5rem;
+  }
+
+  nav.toc .toc-inner {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 1.25rem 1.5rem;
+  }
+
+  nav.toc .toc-title {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 0.75rem;
+  }
+
+  nav.toc ol {
+    columns: 2;
+    column-gap: 2rem;
+    margin: 0;
+    padding-left: 1.1rem;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 0.9rem;
+  }
+
+  nav.toc li { margin-bottom: 0.4rem; break-inside: avoid; }
+  nav.toc a { color: var(--ink); text-decoration: none; border-bottom: 1px solid transparent; }
+  nav.toc a:hover { border-bottom-color: var(--accent); }
+
+  main {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 4rem;
+  }
+
+  .part-heading {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: #ffffff;
+    background: var(--ink);
+    display: inline-block;
+    padding: 0.4rem 0.9rem;
+    border-radius: 2px;
+    margin: 3rem 0 0.5rem;
+  }
+
+  .part-heading:first-of-type { margin-top: 0; }
+
+  h2 {
+    font-size: 1.4rem;
+    margin: 2.2rem 0 0.75rem;
+    padding-top: 0.4rem;
+    border-top: 1px solid var(--line);
+    scroll-margin-top: 1.5rem;
+  }
+
+  h2 .num {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 0.4rem;
+  }
+
+  h3 {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin: 1.4rem 0 0.4rem;
+  }
+
+  p { margin: 0.75rem 0; color: var(--ink); }
+
+  ul, ol.plain { margin: 0.75rem 0; padding-left: 1.3rem; }
+  li { margin-bottom: 0.4rem; }
+
+  strong { color: var(--ink); }
+
+  .keyword {
+    font-family: "Courier New", monospace;
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 0.05rem 0.4rem;
+    border-radius: 3px;
+    font-weight: 700;
+    font-size: 0.92em;
+  }
+
+  address {
+    font-style: normal;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+    margin: 1rem 0;
+    display: inline-block;
+  }
+
+  a { color: var(--accent); }
+
+  .divider {
+    border: none;
+    border-top: 1px dashed var(--line);
+    margin: 3rem 0;
+  }
+
+  .back-to-top {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 0.78rem;
+    text-decoration: none;
+    color: var(--ink-soft);
+  }
+
+  footer {
+    text-align: center;
+    padding: 2rem 1.5rem 3rem;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+  }
+
+  @media (max-width: 560px) {
+    nav.toc ol { columns: 1; }
+    .masthead { padding: 2.25rem 1.25rem 1.75rem; }
+  }
+
+  @media print {
+    .masthead { background: none; color: var(--ink); border-bottom: 2px solid var(--ink); }
+    nav.toc { display: none; }
+    .part-heading { background: none; color: var(--ink); border: 1px solid var(--ink); }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <h1>Privacy Policy &amp; Terms and Conditions</h1>
+</header>
+
+<nav class="toc" aria-label="Table of contents">
+  <div class="toc-inner">
+    <p class="toc-title">On this page</p>
+    <ol>
+      <li><a href="#privacy-intro">Introduction</a></li>
+      <li><a href="#privacy-collect">Information We Collect</a></li>
+      <li><a href="#privacy-use">How We Use Information</a></li>
+      <li><a href="#privacy-consent">Consent and Opt-In</a></li>
+      <li><a href="#privacy-share">How We Share Information</a></li>
+      <li><a href="#privacy-security">Data Security</a></li>
+      <li><a href="#privacy-retention">Data Retention</a></li>
+      <li><a href="#privacy-choices">Your Choices and Rights</a></li>
+      <li><a href="#privacy-children">Children's Privacy</a></li>
+      <li><a href="#privacy-contact">Contact Us</a></li>
+      <li><a href="#privacy-changes">Changes to This Policy</a></li>
+      <li><a href="#terms-accept">Acceptance of Terms</a></li>
+      <li><a href="#terms-program">Description of Program</a></li>
+      <li><a href="#terms-sms">SMS Terms</a></li>
+      <li><a href="#terms-email">Email Terms</a></li>
+      <li><a href="#terms-accuracy">Accuracy of Information</a></li>
+      <li><a href="#terms-delivery">No Guarantee of Delivery</a></li>
+      <li><a href="#terms-ip">Intellectual Property</a></li>
+      <li><a href="#terms-liability">Limitation of Liability</a></li>
+      <li><a href="#terms-law">Governing Law</a></li>
+      <li><a href="#terms-changes">Changes to These Terms</a></li>
+      <li><a href="#terms-contact">Contact Information</a></li>
+    </ol>
+  </div>
+</nav>
+
+<main>
+
+  <span class="part-heading">Part 1</span>
+
+  <h2 id="privacy-intro"><span class="num">1.</span>Introduction</h2>
+  <p><strong>Scavuzzo's Inc.</strong> ("we," "us," or "our") respects your privacy. This Privacy Policy explains how we collect, use, share, and protect information in connection with our email and SMS/text messaging communications, including order confirmations, account updates, invoices, promotional offers, delivery alerts, and other business communications.</p>
+  <p>This policy applies to customers, prospective customers, and other individuals who provide contact information to us or who interact with our email and SMS programs.</p>
+
+  <h2 id="privacy-collect"><span class="num">2.</span>Information We Collect</h2>
+  <p>We may collect the following information when you do business with us, sign up for communications, or interact with our website, sales staff, or order forms:</p>
+  <ul>
+    <li><strong>Contact information:</strong> name, business name, email address, mobile phone number, mailing/delivery address</li>
+    <li><strong>Account and order information:</strong> order history, billing information, delivery preferences, account representative assignments</li>
+    <li><strong>Communication preferences:</strong> opt-in/opt-out status for email and SMS, preferred contact methods</li>
+    <li><strong>Technical information:</strong> email open/click data, SMS delivery status, IP address, and device information collected through email service providers and SMS gateways</li>
+  </ul>
+
+  <h2 id="privacy-use"><span class="num">3.</span>How We Use Your Information</h2>
+  <p>We use the information we collect to:</p>
+  <ul>
+    <li>Send order confirmations, invoices, delivery updates, and account notifications</li>
+    <li>Respond to inquiries and provide customer service</li>
+    <li>Send promotional offers, new product announcements, and pricing updates (only with your consent, where required)</li>
+    <li>Send occasional operational alerts (e.g., weather-related delivery delays, product recalls, supply shortages)</li>
+    <li>Improve our products, services, and communications</li>
+    <li>Comply with legal and regulatory obligations</li>
+  </ul>
+
+  <h2 id="privacy-consent"><span class="num">4.</span>Consent and Opt-In</h2>
+  <h3>Email</h3>
+  <p>By providing your email address to us &mdash; through an order form, account setup, business card exchange, or website sign-up &mdash; you consent to receive business communications from us. Promotional emails include an unsubscribe option in every message.</p>
+  <h3>SMS / Text Messaging</h3>
+  <p>We will only send you text messages if you have affirmatively opted in (for example, by checking a consent box, replying to a keyword campaign, or verbally providing consent that we document). SMS consent is never a condition of purchasing goods or services from us.</p>
+  <p>We do not sell, rent, or share your mobile phone number or email address with third parties for their own marketing purposes.</p>
+
+  <h2 id="privacy-share"><span class="num">5.</span>How We Share Information</h2>
+  <p>We may share your information with:</p>
+  <ul>
+    <li><strong>Service providers</strong> who help us operate our business (e.g., email service providers, SMS gateway providers, order management or CRM platforms, delivery/logistics partners), under confidentiality obligations</li>
+    <li><strong>Legal and regulatory authorities</strong>, when required by law, subpoena, or to protect our rights, property, or safety</li>
+    <li><strong>Successors</strong>, in the event of a merger, acquisition, or sale of business assets</li>
+  </ul>
+  <p>We do not share your mobile number with third parties for their own marketing purposes, and text messaging originator opt-in data will not be shared with any third parties.</p>
+
+  <h2 id="privacy-security"><span class="num">6.</span>Data Security</h2>
+  <p>We maintain reasonable administrative, technical, and physical safeguards designed to protect your information from unauthorized access, disclosure, alteration, or destruction. No method of transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
+
+  <h2 id="privacy-retention"><span class="num">7.</span>Data Retention</h2>
+  <p>We retain contact and communication preference data for as long as reasonably necessary to serve our business relationship with you, comply with legal obligations, resolve disputes, and enforce our agreements. You may request deletion of your information as described below.</p>
+
+  <h2 id="privacy-choices"><span class="num">8.</span>Your Choices and Rights</h2>
+  <ul>
+    <li><strong>Unsubscribe from email:</strong> Click the "unsubscribe" link in any promotional email, or contact us directly.</li>
+    <li><strong>Opt out of SMS:</strong> Reply <span class="keyword">STOP</span> to any text message to stop receiving messages. Reply <span class="keyword">HELP</span> for assistance. You may also contact us directly using the information below.</li>
+    <li><strong>Update your information:</strong> Contact your account representative or use the contact information below to update or correct your contact details.</li>
+    <li><strong>Access/deletion requests:</strong> Depending on your state of residence, you may have rights to request access to, correction of, or deletion of your personal information. Contact us to submit a request.</li>
+  </ul>
+  <p>Operational messages related to an active order or delivery (e.g., "your delivery is delayed") may continue even after opting out of promotional messages where necessary to fulfill an existing transaction, unless otherwise required by law.</p>
+
+  <h2 id="privacy-children"><span class="num">9.</span>Children's Privacy</h2>
+  <p>Our communications are intended for business customers and are not directed to individuals under 18. We do not knowingly collect information from children.</p>
+
+  <h2 id="privacy-contact"><span class="num">10.</span>Contact Us</h2>
+  <p>Questions about this Privacy Policy or your data:</p>
+  <address>
+    <strong>Scavuzzo's Inc.</strong><br>
+    6550 Kansas Ave, Kansas City, KS 66111<br>
+    Email: <a href="mailto:admin@scavuzzos.com">admin@scavuzzos.com</a><br>
+    Phone: 816-231-1517
+  </address>
+
+  <h2 id="privacy-changes"><span class="num">11.</span>Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. The "Last Updated" date at the top reflects the most recent revision. Material changes affecting SMS or email consent will be communicated to affected subscribers where required by law.</p>
+
+  <a class="back-to-top" href="#top">&uarr; Back to top</a>
+
+  <hr class="divider">
+
+  <span class="part-heading">Part 2</span>
+
+  <h2 id="terms-accept"><span class="num">1.</span>Acceptance of Terms</h2>
+  <p>By providing your email address or mobile phone number to <strong>Scavuzzo's Inc.</strong> and opting in to receive communications, you agree to these Terms and Conditions and the Privacy Policy above.</p>
+
+  <h2 id="terms-program"><span class="num">2.</span>Description of Program</h2>
+  <p><strong>Scavuzzo's Inc.</strong> sends the following types of communications by email and/or SMS to opted-in customers and contacts:</p>
+  <ul>
+    <li>Order and delivery confirmations</li>
+    <li>Invoice and account notifications</li>
+    <li>Promotional offers, new products, and seasonal pricing</li>
+    <li>Occasional operational alerts (e.g., weather delays, recalls, supply disruptions, holiday schedule changes)</li>
+  </ul>
+  <p><strong>Message frequency varies</strong> based on your order activity and account type; promotional messages are typically sent no more than 7 messages per week/month.</p>
+
+  <h2 id="terms-sms"><span class="num">3.</span>SMS Terms</h2>
+  <ul>
+    <li><strong>Program name:</strong> Scavuzzo's Inc. Order &amp; Account Alerts</li>
+    <li><strong>Consent:</strong> By opting in (via web form, text keyword, or verbal/written consent captured by our team), you agree to receive automated and/or manual text messages from Scavuzzo's Inc. at the mobile number provided. Consent is not a condition of any purchase.</li>
+    <li><strong>Message and data rates may apply.</strong> Message frequency varies.</li>
+    <li><strong>Opt-out:</strong> Text <span class="keyword">STOP</span> at any time to cancel. You will receive a one-time confirmation that you have been unsubscribed. You may continue to receive account-related transactional texts tied to open orders unless you also opt out of those channels or as required by law.</li>
+    <li><strong>Help:</strong> Text <span class="keyword">HELP</span> for assistance, or contact us at 816-231-1517 / <a href="mailto:admin@scavuzzos.com">admin@scavuzzos.com</a></a>.</li>
+    <li><strong>Carriers:</strong> We are not liable for delayed or undelivered messages. Supported carriers include major U.S. carriers; carriers are not liable for delayed or undelivered messages.</li>
+    <li><strong>Compatible devices:</strong> Standard text-capable mobile devices are required.</li>
+  </ul>
+
+  <h2 id="terms-email"><span class="num">4.</span>Email Terms</h2>
+  <ul>
+    <li>Promotional emails will include a clear and conspicuous unsubscribe mechanism in accordance with the CAN-SPAM Act.</li>
+    <li>Unsubscribe requests will be honored within 10 business days.</li>
+    <li>Transactional and relationship emails (e.g., invoices, order confirmations) related to an active account may continue independent of promotional opt-out status.</li>
+  </ul>
+
+  <h2 id="terms-accuracy"><span class="num">5.</span>Accuracy of Information</h2>
+  <p>You are responsible for providing accurate and current contact information and for notifying us of any changes to your email address or mobile phone number. Scavuzzo's Inc. is not responsible for messages that are not received due to outdated or inaccurate contact information.</p>
+
+  <h2 id="terms-delivery"><span class="num">6.</span>No Guarantee of Delivery</h2>
+  <p>We use commercially reasonable efforts to deliver communications but do not guarantee delivery, as this depends on third-party email and SMS carriers/networks outside our control.</p>
+
+  <h2 id="terms-ip"><span class="num">7.</span>Intellectual Property</h2>
+  <p>All content included in our communications &mdash; including text, graphics, logos, and images &mdash; is the property of Scavuzzo's Inc. or its licensors and may not be reproduced or distributed without permission.</p>
+
+  <h2 id="terms-liability"><span class="num">8.</span>Limitation of Liability</h2>
+  <p>To the fullest extent permitted by law, Scavuzzo's Inc. and its affiliates, officers, employees, and agents shall not be liable for any indirect, incidental, special, or consequential damages arising from your receipt of, or inability to receive, email or SMS communications from us.</p>
+
+  <h2 id="terms-law"><span class="num">9.</span>Governing Law</h2>
+  <p>These Terms and Conditions are governed by the laws of the State of Kansas, without regard to conflict-of-law principles, and any disputes shall be resolved in the state or federal courts located in Kansas.</p>
+
+  <h2 id="terms-changes"><span class="num">10.</span>Changes to These Terms</h2>
+  <p>We reserve the right to modify these Terms and Conditions at any time. Continued receipt of and engagement with our communications after changes are posted constitutes acceptance of the revised terms.</p>
+
+  <h2 id="terms-contact"><span class="num">11.</span>Contact Information</h2>
+  <p>For questions regarding these Terms and Conditions:</p>
+  <address>
+    <strong>Scavuzzo's Inc.</strong><br>
+    6550 Kansas Ave, Kansas City, KS 66111<br>
+    Email: <a href="mailto:admin@scavuzzos.com">admin@scavuzzos.com</a><br>
+    Phone: 816-231-1517
+  </address>
+
+  <p><a class="back-to-top" href="#top">&uarr; Back to top</a></p>
+
+</main>
+
+<footer>
+  &copy; <span id="year">2026</span> Scavuzzo's Inc. All rights reserved.
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
